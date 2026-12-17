@@ -131,25 +131,17 @@ Simulator wawancara kerja yang realistis dengan AI interviewer.
 
 ## 📸 Screenshots
 
-> 💡 *Tempatkan screenshot fitur di sini untuk menampilkan tampilan aplikasi.*
+Tampilan aplikasi Resummy di perangkat Android.
 
-### CV Builder
-<!-- Tambahkan screenshot CV Builder di sini -->
-| Langkah 1 - Data Pribadi | Langkah 8 - Section Manager | Preview CV |
+| CV Builder | CV Analyzer | CV Converter (ATS) |
 |:---:|:---:|:---:|
-| ![CV Builder Step 1](docs/screenshots/cv_builder_step1.png) | ![Section Manager](docs/screenshots/cv_builder_manager.png) | ![CV Preview](docs/screenshots/cv_preview.png) |
+| <img src="docs/screenshots/cv_builder.jpg" alt="CV Builder" width="220"/> | <img src="docs/screenshots/cv_analyzer.jpg" alt="CV Analyzer" width="220"/> | <img src="docs/screenshots/cv_converter.jpg" alt="CV Converter" width="220"/> |
+| Isi pengalaman kerja dengan form terstruktur | Pilih CV dan posisi yang dilamar untuk dianalisis | Upload PDF atau foto CV, AI mengubahnya ke format ATS |
 
-### Interview Prep
-<!-- Tambahkan screenshot Interview di sini -->
-| Setup Interview | Sesi Wawancara | Feedback Detail |
-|:---:|:---:|:---:|
-| ![Interview Setup](docs/screenshots/interview_setup.png) | ![Interview Session](docs/screenshots/interview_session.png) | ![Interview Feedback](docs/screenshots/interview_feedback.png) |
-
-### CV Analyzer & Translator
-<!-- Tambahkan screenshot Analyzer & Translator di sini -->
-| CV Analyzer | Hasil Analisis | CV Translator |
-|:---:|:---:|:---:|
-| ![CV Analyzer](docs/screenshots/cv_analyzer.png) | ![Analysis Result](docs/screenshots/analysis_result.png) | ![CV Translator](docs/screenshots/cv_translator.png) |
+| AI Interview Simulator | Profile & Dark Mode |
+|:---:|:---:|
+| <img src="docs/screenshots/interview_setup.jpg" alt="AI Interview Simulator" width="220"/> | <img src="docs/screenshots/profile_dark_mode.jpg" alt="Profile dan Dark Mode" width="220"/> |
+| Setup simulasi wawancara berbasis CV dan metode STAR | Pengaturan tema gelap dan bahasa (ID/EN) |
 
 ---
 
